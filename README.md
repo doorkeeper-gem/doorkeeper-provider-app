@@ -20,7 +20,7 @@ For more information [about the gem](https://github.com/doorkeeper-gem/doorkeepe
 
 ## Requirements
 
-- Ruby 3.3 (see `.ruby-version`)
+- Ruby 4.0 (see `.ruby-version`)
 - Rails 8.1
 - Doorkeeper 6.0
 - Devise 5.0
