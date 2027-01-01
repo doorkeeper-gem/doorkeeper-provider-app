@@ -1,9 +1,9 @@
-FROM ruby:3.3.12
+FROM ruby:4.0.10
 
 LABEL maintainer="felipe@yerba.dev"
 
 RUN apt-get update && apt-get install -y nodejs --no-install-recommends
-RUN gem install bundler:2.4.6
+RUN gem install bundler:4.0.20
 
 WORKDIR /usr/src/app
 

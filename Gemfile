@@ -3,7 +3,7 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "3.3.12"
+ruby "4.0.10"
 
 gem "rails", "~> 8.1"
 gem "doorkeeper", "~> 6.0.0"
