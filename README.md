@@ -22,7 +22,7 @@ For more information [about the gem](https://github.com/doorkeeper-gem/doorkeepe
 
 - Ruby 3.3 (see `.ruby-version`)
 - Rails 8.1
-- Doorkeeper 5.9
+- Doorkeeper 6.0
 - Devise 5.0
 - SQLite (development and test) or PostgreSQL (production)
 
